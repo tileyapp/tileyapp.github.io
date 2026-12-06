@@ -1,0 +1,87 @@
+Privacy Policy – Munchum
+
+Effective date: 6 December 2026
+
+This privacy policy explains how the mobile game Munchum ("the game") for Android and
+iOS handles information. The game is developed by Dejan Ilic ("I", "me").
+
+IN SHORT
+
+The game does not collect any personal data. It has no user accounts, no advertising, no
+analytics, no tracking and no crash reporting, and it never sends information about you
+to me or to any third party of my own. Your progress stays on your device.
+
+The only exceptions are the services of Google and Apple that you choose to use through
+the game: buying the full game, and (if you sign in) leaderboards and achievements. These
+are provided and governed by Google and Apple, as described below.
+
+INFORMATION STORED ON YOUR DEVICE
+
+The game saves the following on your device only, so that you can continue where you
+left off:
+
+- your game progress (the current level and board, setbacks, endless mode);
+- your settings (sound volume, mute, colour palette, language, whether you have seen the
+  tutorial);
+- your game statistics (for example the highest level reached, the highest tile, the
+  number of moves and merged tiles);
+- whether you have bought the full game (or unlocked it with a code given to app
+  reviewers).
+
+This information is not sent to me or to anyone else. It is deleted when you uninstall
+the game or clear its data. On iOS, your device's own backup (for example iCloud backup)
+may include it, as for any app; this is handled by Apple under its privacy policy.
+
+BUYING THE FULL GAME
+
+The full game is unlocked with a one-time in-app purchase. The purchase is handled
+entirely by Google Play (Android) or the Apple App Store (iOS). I never receive your
+name, payment details or account information. The game only learns from the store
+whether the full game has been bought, so that it can unlock the levels and restore the
+purchase after a reinstall.
+
+- Google Privacy Policy: https://policies.google.com/privacy
+- Apple Privacy Policy: https://www.apple.com/legal/privacy/
+
+LEADERBOARDS AND ACHIEVEMENTS
+
+If you are signed in to Google Play Games (Android) or Apple Game Center (iOS), the game
+sends your scores (highest level reached, highest tile value, longest chain reaction) and
+the achievements you earn to that service, so they can be shown on its leaderboards and
+in your profile. Your player profile, and what other players can see of it, are managed
+by Google or Apple under their own privacy policies and settings (linked above). You can
+play the full game without signing in to either service.
+
+INTERNET ACCESS
+
+The game uses the internet only to talk to the services above (the store for the
+purchase, Google Play Games or Game Center for leaderboards and achievements). It does
+not download or upload anything else.
+
+CHILDREN
+
+The game is suitable for all ages and is also meant for children. It does not collect
+personal data from anyone, including children under 13: no names, ages, email
+addresses, device identifiers, location, photos or contacts. It shows no ads and has no
+chat or way to share content with other players. Purchases and the sign-in to Google Play
+Games or Game Center are optional and are subject to the parental controls and account
+rules of Google and Apple (for example Google Family Link and Apple's Family Sharing / Ask
+to Buy). A parent who has a question can contact me at the address below.
+
+YOUR RIGHTS
+
+Because I do not collect or store any personal data about you, there is no personal data
+of yours that I could show, correct or delete. To delete the data stored on your device,
+uninstall the game or clear its data. For data held by Google or Apple (purchases, game
+profiles, scores), please use their privacy tools. You are always welcome to contact me
+with questions.
+
+CHANGES TO THIS POLICY
+
+If the game changes in a way that affects your privacy (for example new features that
+use data), I will update this policy and its effective date above.
+
+CONTACT
+
+Dejan Ilic
+Email: dejan.nm.ilic.dev@gmail.com
